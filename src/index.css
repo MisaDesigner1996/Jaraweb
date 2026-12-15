@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #0B3558;
+    background-color: #FFFFFF;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html[dir="rtl"],
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] h4,
+  html[dir="rtl"] .font-display {
+    font-family: "IBM Plex Sans Arabic", "DM Sans", system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .option4-theme {
+    --font-display: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+    font-family: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+    color: #0B3558;
+  }
+
+  .option4-theme h1,
+  .option4-theme h2,
+  .option4-theme h3,
+  .option4-theme h4,
+  .option4-theme .calendly-display {
+    font-family: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+  }
+
+  html[dir="rtl"] .option4-theme,
+  html[dir="rtl"] .option4-theme h1,
+  html[dir="rtl"] .option4-theme h2,
+  html[dir="rtl"] .option4-theme h3,
+  html[dir="rtl"] .option4-theme h4,
+  html[dir="rtl"] .option4-theme .calendly-display,
+  html[dir="rtl"] .option4-theme .font-display {
+    font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
+
+.option4-theme .option4-hero-title,
+.option4-theme .option4-section-heading,
+.option4-theme .option4-editorial-title {
+  font-family: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.032em;
+}
+
+html[dir="rtl"] .option4-theme .option4-editorial-title {
+  font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.option4-hero-gradient {
+  background:
+    radial-gradient(58% 52% at 88% 54%, rgba(168, 152, 248, 0.94) 0%, rgba(168, 152, 248, 0) 74%),
+    radial-gradient(50% 44% at 12% 86%, rgba(254, 212, 178, 0.84) 0%, rgba(254, 212, 178, 0) 72%),
+    radial-gradient(52% 46% at 88% 84%, rgba(246, 198, 206, 0.84) 0%, rgba(246, 198, 206, 0) 72%),
+    radial-gradient(64% 48% at 44% 40%, rgba(68, 124, 224, 0.88) 0%, rgba(68, 124, 224, 0) 76%),
+    linear-gradient(180deg, #2B4B8B 0%, #3768C0 28%, #6D97EE 56%, #DDD9FF 78%, #FFFFFF 100%);
+}
+
+.calendly-stories-gradient {
+  background:
+    radial-gradient(48% 55% at 14% 72%, rgba(252, 211, 173, 0.65) 0%, rgba(252, 211, 173, 0) 70%),
+    radial-gradient(50% 55% at 86% 72%, rgba(245, 199, 199, 0.65) 0%, rgba(245, 199, 199, 0) 70%),
+    linear-gradient(180deg, #0644A8 0%, #1C69DB 42%, #9DC4FF 76%, #FFFFFF 100%);
+}
+
+/* Hide scrollbars cleanly for horizontal mobile carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

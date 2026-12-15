@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix JARA",
+  "description": "A smarter AI shopping experience for your customers. Build, manage, and grow your online business with an intelligent e-commerce platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
